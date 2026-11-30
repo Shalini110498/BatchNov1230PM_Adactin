@@ -2,23 +2,23 @@ import { When, Then } from "@cucumber/cucumber";
 import { expect } from "@playwright/test";
 
 When('user select the {string} by clicking select location field', async function(location){
-  await this.searchpage.selectlocation(location);
+  await this.searchPage.selectlocation(location);
 });
 
 When('user select the {string} by clicking select hotel field', async function(hotel){
-  await this.searchpage.selecthotel(hotel);
+  await this.searchPage.selecthotel(hotel);
 });
 
 When('user select the {string} by clicking select room type field', async function(roomType){
-  await this.searchpage.selectroomtype(roomType);
+  await this.searchPage.selectroomtype(roomType);
 });
 
 When('User select the {string} by clicking select click per room field', async function(childperroom){
-  await this.searchpage.selectnochild(childperroom);
+  await this.searchPage.selectnochild(childperroom);
 });
 
 When('user click the search button', async function(){
- await this.searchpage.clickSearchButton();
+ await this.searchPage.clickSearchButton();
 });
 
 Then('the user should navigate to select hotel page', async function() {

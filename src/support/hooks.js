@@ -3,6 +3,7 @@ import { chromium } from '@playwright/test';
 import LoginPage from "../pages/adactin.login.js";
 import SearchPage from "../pages/adactin.search.js"
 import SelectPage from "../pages/adactin.select.js"
+import BookingHotel from "../pages/adactin_bookingpage.js";
 setDefaultTimeout(30000);
 
 Before(async function () {
@@ -15,6 +16,7 @@ Before(async function () {
     this.loginPage = null;
     this.searchPage = null;
     this.selectPage = null;
+    this.bookpage = null;
 
     // Creating the instances
 
@@ -26,6 +28,7 @@ Before(async function () {
     this.loginPage = new LoginPage(this.page)
     this.searchPage = new SearchPage(this.page)
     this.selectPage = new SelectPage(this.page)
+    this.bookpage = new BookingHotel(this.page)
 });
 
 

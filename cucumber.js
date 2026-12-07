@@ -4,5 +4,8 @@ export default{
         'src/stepdefinitions/**/*.js',
         'src/support/**/*.js'
     ],
-    format:['progress']
+    format:['progress','allure-cucumberjs/reporter'],
+    formatOptions:{
+        resultsDir:'allure-results'
+    }
 };

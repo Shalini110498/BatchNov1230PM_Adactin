@@ -32,7 +32,8 @@ pipeline {
 
             script{
                 if(fileExists('allure-results')){
-                    bat 'npm run allure-generate'}
+                    allure([results:[[path:'allure-results']]])
+                 }
                  else {
                         echo No Allure results found
                  }

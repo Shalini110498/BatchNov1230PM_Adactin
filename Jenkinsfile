@@ -22,7 +22,7 @@ pipeline {
         stage('Execute Automation Tests'){
             steps{
                 echo 'Executing Playwright Scripts'
-                bat 'npm run test'
+                bat 'npm test'
             }
         }
     }
@@ -32,15 +32,12 @@ pipeline {
 
             script{
                 if(fileExists('allure-results')){
-                    bat * * *
-                    if exist "allure-results\\*"(
-                        npm run allure-generate
-                    ) else (
+                    bat 'npm run allure-generate'}
+                 else {
                         echo No Allure results found
-                    ) * * *
+                 }
                 }
             }
-        }
         success{
             echo 'Automation execution completed successfully'
         }

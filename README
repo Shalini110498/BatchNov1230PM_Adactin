@@ -10,4 +10,5 @@ Src
     support ---> Before the Execution and After the Execution will be configured here
         hooks.js
     Jenkinsfile ---> Configured Pipeline
-    GitHub Web Hooks Implemented
+    Updated GitHub Web Hooks Implemented
+    
